@@ -12,6 +12,8 @@ Choose one route. You don't need both.
 copilot plugin install sabajamalian/technical-report-skill
 ```
 
+Copilot CLI has deprecated direct plugin installs. If your version no longer supports this command, use the standalone route below.
+
 **Standalone skill:** From your project, with a version of the GitHub CLI that supports [`gh skill install`](https://cli.github.com/manual/gh_skill_install), run:
 
 ```shell
