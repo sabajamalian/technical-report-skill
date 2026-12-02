@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "technical-report-skill",
+  "version": "1.0.0",
+  "description": "Draft and review technical reports that tie recommendations to evidence, tradeoffs, and next decisions.",
+  "repository": "https://github.com/sabajamalian/technical-report-skill",
+  "license": "MIT"
+}
